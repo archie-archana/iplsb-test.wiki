@@ -27,4 +27,6 @@ for which the port 443 send back the ack bit to port 51433
 d. Explain the process of dynamic IP configuration with the available packets in this
 capture file
 
+when a bootp requested, it assigns a ip from the pool 
+
 ![image](https://github.com/archie-archana/iplsb-test/assets/140914702/d9fb3e3d-8b0d-403c-8501-d6eba160724d)
